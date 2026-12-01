@@ -3,9 +3,9 @@
   "ticker": "GC=F",
   "group": "metals",
   "first": "2000-08-30",
-  "last": "2026-11-29",
-  "close": 3696.699951,
-  "prev": 3639.600098,
+  "last": "2026-12-01",
+  "close": 3679.0,
+  "prev": 3665.800049,
   "contract": {
    "name": "Gold Feb 27",
    "month": 2,
@@ -17,9 +17,9 @@
   "ticker": "SI=F",
   "group": "metals",
   "first": "2000-08-30",
-  "last": "2026-11-29",
-  "close": 44.57,
-  "prev": 43.167,
+  "last": "2026-12-01",
+  "close": 44.255001,
+  "prev": 42.917999,
   "contract": {
    "name": "Silver Mar 27",
    "month": 3,
@@ -31,9 +31,9 @@
   "ticker": "PL=F",
   "group": "metals",
   "first": "2000-01-04",
-  "last": "2026-11-29",
-  "close": 1329.199951,
-  "prev": 1313.900024,
+  "last": "2026-12-01",
+  "close": 1312.699951,
+  "prev": 1300.099976,
   "contract": {
    "name": "Platinum Jan 27",
    "month": 1,
@@ -45,9 +45,9 @@
   "ticker": "PA=F",
   "group": "metals",
   "first": "2000-01-04",
-  "last": "2026-11-29",
-  "close": 899.0,
-  "prev": 878.799988,
+  "last": "2026-12-01",
+  "close": 902.5,
+  "prev": 875.799988,
   "contract": {
    "name": "Palladium Mar 27",
    "month": 3,
@@ -59,9 +59,9 @@
   "ticker": "HG=F",
   "group": "metals",
   "first": "2000-08-30",
-  "last": "2026-11-29",
-  "close": 5.615,
-  "prev": 5.517,
+  "last": "2026-12-01",
+  "close": 5.612,
+  "prev": 5.462,
   "contract": {
    "name": "Copper Mar 27",
    "month": 3,
@@ -73,9 +73,9 @@
   "ticker": "ALI=F",
   "group": "metals",
   "first": "2014-05-06",
-  "last": "2026-11-29",
-  "close": 2772.25,
-  "prev": 2822.25,
+  "last": "2026-12-01",
+  "close": 2820.25,
+  "prev": 2826.75,
   "contract": {
    "name": "Aluminum Futures,Feb-2027",
    "month": 2,
@@ -87,25 +87,37 @@
   "ticker": "HRC=F",
   "group": "metals",
   "first": "2008-10-20",
-  "last": "2026-11-27",
-  "close": 1433.0,
-  "prev": 1403.0
+  "last": "2026-12-01",
+  "close": 1404.0,
+  "prev": 1403.0,
+  "contract": {
+   "name": "U.S. Midwest Domestic Hot-Rolle",
+   "month": 12,
+   "year": 2026,
+   "exchange": "COMEX"
+  }
  },
  "WHEAT": {
   "ticker": "ZW=F",
   "group": "grains",
   "first": "2000-07-17",
-  "last": "2026-11-29",
-  "close": 594.75,
-  "prev": 566.5
+  "last": "2026-12-01",
+  "close": 591.75,
+  "prev": 560.5,
+  "contract": {
+   "name": "Chicago SRW Wheat Futures,Mar-2",
+   "month": 3,
+   "year": 2027,
+   "exchange": "CBOT"
+  }
  },
  "CORN": {
   "ticker": "ZC=F",
   "group": "grains",
   "first": "2000-07-17",
-  "last": "2026-11-29",
-  "close": 462.5,
-  "prev": 446.75,
+  "last": "2026-12-01",
+  "close": 457.0,
+  "prev": 440.5,
   "contract": {
    "name": "Corn Futures,Mar-2027",
    "month": 3,
@@ -117,9 +129,9 @@
   "ticker": "ZS=F",
   "group": "grains",
   "first": "2000-09-15",
-  "last": "2026-11-29",
-  "close": 1271.25,
-  "prev": 1266.25,
+  "last": "2026-12-01",
+  "close": 1258.75,
+  "prev": 1261.0,
   "contract": {
    "name": "Soybean Futures,Jan-2027",
    "month": 1,
@@ -131,9 +143,9 @@
   "ticker": "ZL=F",
   "group": "grains",
   "first": "2000-03-15",
-  "last": "2026-11-29",
-  "close": 59.669998,
-  "prev": 58.860001,
+  "last": "2026-12-01",
+  "close": 58.860001,
+  "prev": 58.450001,
   "contract": {
    "name": "Soybean Oil Futures,Jan-2027",
    "month": 1,
@@ -145,9 +157,9 @@
   "ticker": "ZM=F",
   "group": "grains",
   "first": "2000-05-15",
-  "last": "2026-11-29",
-  "close": 362.100006,
-  "prev": 366.299988,
+  "last": "2026-12-01",
+  "close": 361.799988,
+  "prev": 364.600006,
   "contract": {
    "name": "Soybean Meal Futures,Jan-2027",
    "month": 1,
@@ -159,13 +171,13 @@
   "ticker": "KC=F",
   "group": "softs",
   "first": "2000-01-03",
-  "last": "2026-11-27",
-  "close": 280.850006,
-  "prev": 275.649994,
+  "last": "2026-12-01",
+  "close": 266.299988,
+  "prev": 272.700012,
   "contract": {
    "name": "Coffee Dec 26",
-   "month": 12,
-   "year": 2026,
+   "month": 3,
+   "year": 2027,
    "exchange": "ICE Futures"
   }
  },
@@ -173,9 +185,9 @@
   "ticker": "CL=F",
   "group": "energy",
   "first": "2000-08-23",
-  "last": "2026-11-29",
-  "close": 83.849998,
-  "prev": 83.080002,
+  "last": "2026-12-01",
+  "close": 83.489998,
+  "prev": 82.400002,
   "contract": {
    "name": "Crude Oil Jan 27",
    "month": 1,
@@ -187,17 +199,23 @@
   "ticker": "BZ=F",
   "group": "energy",
   "first": "2007-07-30",
-  "last": "2026-11-29",
-  "close": 91.5,
-  "prev": 95.440002
+  "last": "2026-12-01",
+  "close": 89.389999,
+  "prev": 95.660004,
+  "contract": {
+   "name": "Brent Crude Oil Last Day Financ",
+   "month": 3,
+   "year": 2027,
+   "exchange": "NY Mercantile"
+  }
  },
  "NATGAS": {
   "ticker": "NG=F",
   "group": "energy",
   "first": "2000-08-30",
-  "last": "2026-11-29",
-  "close": 3.447,
-  "prev": 3.491,
+  "last": "2026-12-01",
+  "close": 3.435,
+  "prev": 3.383,
   "contract": {
    "name": "Natural Gas Jan 27",
    "month": 1,
@@ -209,9 +227,9 @@
   "ticker": "RB=F",
   "group": "energy",
   "first": "2000-11-01",
-  "last": "2026-11-29",
-  "close": 2.4568,
-  "prev": 2.4439,
+  "last": "2026-12-01",
+  "close": 2.4756,
+  "prev": 2.4342,
   "contract": {
    "name": "RBOB Gasoline Jan 27",
    "month": 1,
@@ -223,9 +241,9 @@
   "ticker": "HO=F",
   "group": "energy",
   "first": "2000-09-01",
-  "last": "2026-11-29",
-  "close": 3.7118,
-  "prev": 3.7145,
+  "last": "2026-12-01",
+  "close": 3.6308,
+  "prev": 3.6458,
   "contract": {
    "name": "Heating Oil Jan 27",
    "month": 1,
@@ -237,105 +255,105 @@
   "ticker": "JPY=X",
   "group": "fx",
   "first": "2000-01-03",
-  "last": "2026-11-30",
-  "close": 159.542007,
-  "prev": 159.281006
+  "last": "2026-12-01",
+  "close": 159.766998,
+  "prev": 159.561005
  },
  "USDCAD": {
   "ticker": "CAD=X",
   "group": "fx",
   "first": "2003-09-17",
-  "last": "2026-11-30",
-  "close": 1.42628,
-  "prev": 1.42453
+  "last": "2026-12-01",
+  "close": 1.42627,
+  "prev": 1.42525
  },
  "EURUSD": {
   "ticker": "EURUSD=X",
   "group": "fx",
   "first": "2003-12-01",
-  "last": "2026-11-30",
-  "close": 1.091822,
-  "prev": 1.097213
+  "last": "2026-12-01",
+  "close": 1.09218,
+  "prev": 1.093326
  },
  "GBPUSD": {
   "ticker": "GBPUSD=X",
   "group": "fx",
   "first": "2003-12-01",
-  "last": "2026-11-30",
-  "close": 1.308233,
-  "prev": 1.310736
+  "last": "2026-12-01",
+  "close": 1.307566,
+  "prev": 1.30965
  },
  "AUDUSD": {
   "ticker": "AUDUSD=X",
   "group": "fx",
   "first": "2006-05-16",
-  "last": "2026-11-30",
-  "close": 0.664452,
-  "prev": 0.663596
+  "last": "2026-12-01",
+  "close": 0.664938,
+  "prev": 0.66477
  },
  "USDCHF": {
   "ticker": "CHF=X",
   "group": "fx",
   "first": "2003-09-17",
-  "last": "2026-11-30",
-  "close": 0.83801,
-  "prev": 0.8345
+  "last": "2026-12-01",
+  "close": 0.83972,
+  "prev": 0.83657
  },
  "NZDUSD": {
   "ticker": "NZDUSD=X",
   "group": "fx",
   "first": "2003-12-01",
-  "last": "2026-11-30",
-  "close": 0.545732,
-  "prev": 0.547073
+  "last": "2026-12-01",
+  "close": 0.544277,
+  "prev": 0.546218
  },
  "EURJPY": {
   "ticker": "EURJPY=X",
   "group": "fx",
   "first": "2003-01-23",
-  "last": "2026-11-30",
-  "close": 174.147995,
-  "prev": 174.723999
+  "last": "2026-12-01",
+  "close": 174.421005,
+  "prev": 174.451996
  },
  "GBPJPY": {
   "ticker": "GBPJPY=X",
   "group": "fx",
   "first": "2003-12-01",
-  "last": "2026-11-30",
-  "close": 208.712997,
-  "prev": 208.761993
+  "last": "2026-12-01",
+  "close": 208.878006,
+  "prev": 208.959
  },
  "EURGBP": {
   "ticker": "EURGBP=X",
   "group": "fx",
   "first": "2000-01-03",
-  "last": "2026-11-30",
-  "close": 0.83434,
-  "prev": 0.83689
+  "last": "2026-12-01",
+  "close": 0.83503,
+  "prev": 0.83479
  },
  "USDCNY": {
   "ticker": "CNY=X",
   "group": "fx",
   "first": "2001-06-25",
-  "last": "2026-11-30",
-  "close": 6.6528,
+  "last": "2026-12-01",
+  "close": 6.662,
   "prev": 6.664
  },
  "DXY": {
   "ticker": "DX-Y.NYB",
   "group": "fx",
   "first": "2000-01-03",
-  "last": "2026-11-29",
-  "close": 104.181999,
-  "prev": 104.010002
+  "last": "2026-12-01",
+  "close": 104.164001,
+  "prev": 104.389999
  },
  "EUR_FUT": {
   "ticker": "6E=F",
   "group": "fx",
   "first": "2000-09-12",
-  "last": "2026-11-29",
-  "close": 1.09215,
-  "prev": 1.0944,
+  "last": "2026-12-01",
+  "close": 1.09265,
+  "prev": 1.0895,
   "contract": {
    "name": "Euro FX Futures,Dec-2026",
    "month": 12,
@@ -347,8 +365,8 @@
   "ticker": "6J=F",
   "group": "fx",
   "first": "2000-09-13",
-  "last": "2026-11-29",
-  "close": 0.006276,
+  "last": "2026-12-01",
+  "close": 0.006266,
   "prev": 0.006277,
   "contract": {
    "name": "Japanese Yen Futures,Dec-2026",
@@ -361,9 +379,9 @@
   "ticker": "6B=F",
   "group": "fx",
   "first": "2000-10-05",
-  "last": "2026-11-29",
-  "close": 1.3082,
-  "prev": 1.3099,
+  "last": "2026-12-01",
+  "close": 1.3081,
+  "prev": 1.3042,
   "contract": {
    "name": "British Pound Futures,Dec-2026",
    "month": 12,
@@ -375,25 +393,37 @@
   "ticker": "6C=F",
   "group": "fx",
   "first": "2000-05-23",
-  "last": "2026-11-29",
-  "close": 0.7016,
-  "prev": 0.70245
+  "last": "2026-12-01",
+  "close": 0.70175,
+  "prev": 0.70085,
+  "contract": {
+   "name": "Canadian Dollar Futures,Dec-202",
+   "month": 12,
+   "year": 2026,
+   "exchange": "CME"
+  }
  },
  "AUD_FUT": {
   "ticker": "6A=F",
   "group": "fx",
   "first": "2000-11-08",
-  "last": "2026-11-29",
-  "close": 0.66395,
-  "prev": 0.66445
+  "last": "2026-12-01",
+  "close": 0.6644,
+  "prev": 0.6609,
+  "contract": {
+   "name": "Australian Dollar Futures,Dec-2",
+   "month": 12,
+   "year": 2026,
+   "exchange": "CME"
+  }
  },
  "CHF_FUT": {
   "ticker": "6S=F",
   "group": "fx",
   "first": "2000-11-10",
-  "last": "2026-11-29",
-  "close": 1.1956,
-  "prev": 1.19805,
+  "last": "2026-12-01",
+  "close": 1.19305,
+  "prev": 1.1905,
   "contract": {
    "name": "Swiss Franc Futures,Dec-2026",
    "month": 12,
@@ -405,24 +435,30 @@
   "ticker": "6N=F",
   "group": "fx",
   "first": "2000-06-09",
-  "last": "2026-11-29",
-  "close": 0.5459,
-  "prev": 0.54665
+  "last": "2026-12-01",
+  "close": 0.54435,
+  "prev": 0.54305,
+  "contract": {
+   "name": "New Zealand Dollar Futures,Dec-",
+   "month": 12,
+   "year": 2026,
+   "exchange": "CME"
+  }
  },
  "BTC": {
   "ticker": "BTC-USD",
   "group": "crypto",
   "first": "2014-09-17",
-  "last": "2026-11-30",
-  "close": 60214.578125,
-  "prev": 59321.421875
+  "last": "2026-12-01",
+  "close": 61310.058594,
+  "prev": 59535.660156
  },
  "ETH": {
   "ticker": "ETH-USD",
   "group": "crypto",
   "first": "2017-11-09",
-  "last": "2026-11-30",
-  "close": 1665.319946,
-  "prev": 1645.990967
+  "last": "2026-12-01",
+  "close": 1712.540039,
+  "prev": 1663.074585
  }
 }
