@@ -201,13 +201,7 @@
   "first": "2007-07-30",
   "last": "2026-12-24",
   "close": 90.800003,
-  "prev": 90.650002,
-  "contract": {
-   "name": "BZG27.NYM",
-   "month": 2,
-   "year": 2027,
-   "exchange": "NY Mercantile"
-  }
+  "prev": 90.650002
  },
  "NATGAS": {
   "ticker": "NG=F",
@@ -217,8 +211,8 @@
   "close": 3.444,
   "prev": 3.543,
   "contract": {
-   "name": "Natural Gas Jan 27",
-   "month": 1,
+   "name": "Natural Gas Feb 27",
+   "month": 2,
    "year": 2027,
    "exchange": "NY Mercantile"
   }
@@ -279,9 +273,9 @@
   "ticker": "GBPUSD=X",
   "group": "fx",
   "first": "2003-12-01",
-  "last": "2026-12-24",
-  "close": 1.275022,
-  "prev": 1.279771
+  "last": "2026-12-26",
+  "close": 1.27964,
+  "prev": 1.275022
  },
  "AUDUSD": {
   "ticker": "AUDUSD=X",
@@ -449,16 +443,16 @@
   "ticker": "BTC-USD",
   "group": "crypto",
   "first": "2014-09-17",
-  "last": "2026-12-26",
-  "close": 50060.179688,
-  "prev": 49187.496094
+  "last": "2026-12-27",
+  "close": 49245.460938,
+  "prev": 49856.128906
  },
  "ETH": {
   "ticker": "ETH-USD",
   "group": "crypto",
   "first": "2017-11-09",
-  "last": "2026-12-26",
-  "close": 1588.869995,
-  "prev": 1559.995728
+  "last": "2026-12-27",
+  "close": 1579.319946,
+  "prev": 1587.824707
  }
 }
